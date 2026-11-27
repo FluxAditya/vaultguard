@@ -45,15 +45,6 @@ This is a test lab, not real banking software. It does not implement persistent 
 
 Publish this folder as the repository root so its workflow and package lock are found. CI installs dependencies and browsers, checks TypeScript and runs all projects. `BASE_URL` can target another instance of this exact simulator; it disables automatic local server startup. It cannot target an arbitrary banking website without adapting API routes and page objects. `.env.example` documents configuration; variables must be exported explicitly.
 
-## Resume example
-
-**VaultGuard ? Banking Automation | Playwright, TypeScript, API testing, GitHub Actions**
-
-- Built a banking automation lab covering customer registration, authenticated transfers, transaction history and failure recovery.
-- Verified balance integrity, account isolation and transfer idempotency with API tests, including concurrent duplicate requests.
-- Added reusable page objects, isolated test fixtures, desktop/mobile browser coverage and CI failure evidence.
-
-Use passing results you have personally verified. Read `docs/test-plan.md` and `docs/interview-guide.md` to explain the design; do not claim production banking experience from this simulator.
 
 ## Local verification
 
