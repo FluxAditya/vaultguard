@@ -52,4 +52,4 @@ http.createServer(async (req,res) => {
     user.keys.set(key,{signature,result}); return reply(res,201,result);
   }
   reply(res,404,{error:'Not found'});
-}).listen(4190,process.env.HOST || '127.0.0.1',()=>console.log('VaultGuard: http://127.0.0.1:4190'));
+}).listen(4300,process.env.HOST || '127.0.0.1',()=>console.log('VaultGuard: http://127.0.0.1:4300'));

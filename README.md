@@ -13,7 +13,7 @@ npx playwright install chromium firefox
 npm start
 ```
 
-Open http://127.0.0.1:4190, create an account (password at least 10 characters), sign in and transfer simulated money from checking to savings. Stop with Ctrl+C. New customers receive $1,000 checking and $500 savings. All data is in memory and disappears when the server stops.
+Open http://127.0.0.1:4300, create an account (password at least 10 characters), sign in and transfer simulated money from checking to savings. Stop with Ctrl+C. New customers receive $1,000 checking and $500 savings. All data is in memory and disappears when the server stops.
 
 ## Run automation
 
@@ -55,3 +55,5 @@ node node_modules/@playwright/test/cli.js test --project=api --project=chromium 
 ```
 
 The lost-response scenario commits a transfer, replaces the response with a 504, then retries and checks that the account was debited only once.
+
+Firefox troubleshooting: the original port 4190 caused Firefox to display "This address is restricted". The demo and tests now use port 4300. Restart any manually running demo server after updating. A separate browserContext.newPage crash persists in the agent execution environment; rerun Firefox from your own terminal to verify.

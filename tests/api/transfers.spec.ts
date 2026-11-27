@@ -25,7 +25,7 @@ test('concurrent duplicate requests create one transaction', async ({ request, c
     expect(state.accounts[0].balance).toBe(99500);
 });
 test('another customer account cannot receive a transfer', async ({ request, customer, playwright }) => {
-    const other = await playwright.request.newContext({ baseURL: process.env.BASE_URL || 'http://127.0.0.1:4190' });
+    const other = await playwright.request.newContext({ baseURL: process.env.BASE_URL || 'http://127.0.0.1:4300' });
     try {
         const second = await createCustomer(other);
         const result = await request.post('/api/transfers', { data: { from: customer.accounts[0].id, to: second.accounts[0].id, amount: 100 }, headers: { 'Idempotency-Key': randomUUID() } });
