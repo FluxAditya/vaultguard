@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VaultGuard Banking Lab</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><strong>VAULTGUARD</strong><span>Banking reliability lab ? Demo money only</span></header>
+<main><section id="auth"><h1>Your banking test lab</h1><p>Create an account to explore transfers and transaction history. Every new account receives $1,000 checking and $500 savings in simulated funds.</p>
+<div class="columns"><form id="register"><h2>Create account</h2><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Password<input name="password" type="password" minlength="10" required autocomplete="new-password"></label><button>Create account</button></form>
+<form id="login"><h2>Sign in</h2><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button>Sign in</button></form></div></section>
+<section id="dashboard" hidden><div class="heading"><h1>Account overview</h1><button id="logout">Sign out</button></div><p id="welcome"></p><div id="accounts" class="columns"></div>
+<form id="transfer"><h2>Transfer money</h2><label>From account<select name="from"></select></label><label>To account<select name="to"></select></label><label>Amount ($)<input name="amount" inputmode="decimal" required></label><button>Transfer money</button></form>
+<h2>Transaction history</h2><ul id="history"></ul></section><p id="message" role="status" aria-live="polite"></p></main><script src="/app.js"></script></body></html>
